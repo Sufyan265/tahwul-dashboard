@@ -1,0 +1,110 @@
+{
+  "trackingCategories": [
+    {
+      "id": "track-1",
+      "name": "Active Tasks",
+      "totalItems": 12,
+      "completedItems": 5,
+      "items": [
+        {
+          "id": "item-1",
+          "name": "Review Documentation",
+          "status": "active",
+          "progress": 80,
+          "assignee": "Ahmed Hassan",
+          "dueDate": "2024-03-10",
+          "priority": "high"
+        },
+        {
+          "id": "item-2",
+          "name": "Data Collection",
+          "status": "active",
+          "progress": 60,
+          "assignee": "Sara Ahmed",
+          "dueDate": "2024-03-12",
+          "priority": "medium"
+        },
+        {
+          "id": "item-3",
+          "name": "Analysis Report",
+          "status": "pending",
+          "progress": 20,
+          "assignee": "Khaled Omar",
+          "dueDate": "2024-03-15",
+          "priority": "high"
+        },
+        {
+          "id": "item-4",
+          "name": "Team Review",
+          "status": "completed",
+          "progress": 100,
+          "assignee": "Fatima Ali",
+          "dueDate": "2024-03-08",
+          "priority": "medium"
+        }
+      ]
+    },
+    {
+      "id": "track-2",
+      "name": "Pending Approvals",
+      "totalItems": 8,
+      "completedItems": 3,
+      "items": [
+        {
+          "id": "item-5",
+          "name": "Budget Approval",
+          "status": "pending",
+          "progress": 0,
+          "assignee": "Director",
+          "dueDate": "2024-03-11",
+          "priority": "high"
+        },
+        {
+          "id": "item-6",
+          "name": "Policy Update",
+          "status": "active",
+          "progress": 45,
+          "assignee": "Legal Team",
+          "dueDate": "2024-03-14",
+          "priority": "low"
+        }
+      ]
+    },
+    {
+      "id": "track-3",
+      "name": "Completed",
+      "totalItems": 15,
+      "completedItems": 15,
+      "items": [
+        {
+          "id": "item-7",
+          "name": "Initial Assessment",
+          "status": "completed",
+          "progress": 100,
+          "assignee": "Ahmed Hassan",
+          "dueDate": "2024-03-01",
+          "priority": "high"
+        },
+        {
+          "id": "item-8",
+          "name": "Stakeholder Meeting",
+          "status": "completed",
+          "progress": 100,
+          "assignee": "Sara Ahmed",
+          "dueDate": "2024-03-02",
+          "priority": "medium"
+        }
+      ]
+    }
+  ],
+  "filters": {
+    "status": ["All", "Active", "Pending", "Completed"],
+    "priority": ["All", "High", "Medium", "Low"]
+  },
+  "summary": {
+    "totalTasks": 35,
+    "activeTasks": 12,
+    "pendingTasks": 8,
+    "completedTasks": 15
+  }
+}

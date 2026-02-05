@@ -1,0 +1,149 @@
+{
+  "timeline": {
+    "year": 2026,
+    "milestones": [
+      { "date": "Mar 17", "label": "Kickoff Workshop", "status": "completed" },
+      { "date": "March 18", "label": "Data Collection", "status": "completed" },
+      { "date": "May 8", "label": "Initial Phase", "status": "in-progress" },
+      { "date": "May 9-July 12", "label": "Verification", "status": "pending" },
+      { "date": "July 13", "label": "Completion Reviews", "status": "pending" },
+      { "date": "August 21", "label": "Cycle Conclusion", "status": "pending" }
+    ]
+  },
+  "stats": [
+    { "value": "78.65%", "label": "Overall Progress", "icon": "progress" },
+    { "value": "95", "label": "Total Criteria", "icon": "criteria" },
+    { "value": "52", "label": "Completed Criteria", "icon": "completed" },
+    { "value": "386", "label": "Evidence Documents", "icon": "documents" },
+    { "value": "302", "label": "Evidence Completed", "icon": "evidence" },
+    { "value": "258", "label": "Uploaded To DGA", "icon": "uploaded" }
+  ],
+  "progressCategories": [
+    {
+      "id": "strategy",
+      "name": "Strategy And Planning",
+      "percentage": 97.78,
+      "items": [
+        { "name": "Digital Transformation", "statuses": [1, 2, 2, 3] },
+        { "name": "Digital Governance", "statuses": [1, 2, 2, 4] },
+        { "name": "Enterprise Architecture", "statuses": [3, 3, 2, 4] },
+        { "name": "Skill & Capacity Building", "statuses": [1, 2, 2, 5] }
+      ]
+    },
+    {
+      "id": "organization",
+      "name": "Organization And Culture",
+      "percentage": 70.83,
+      "items": [
+        { "name": "Digital Culture And Environment", "statuses": [1, 2, 2, 3] },
+        { "name": "Leadership Development", "statuses": [2, 2, 2, 4] }
+      ]
+    },
+    {
+      "id": "operations",
+      "name": "Operations And Execution",
+      "percentage": 80.00,
+      "items": [
+        { "name": "Business Processes", "statuses": [2, 3, 3, 4] }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business Continuity",
+      "percentage": 90.59,
+      "items": [
+        { "name": "Risk Management", "statuses": [3, 3, 2, 3] },
+        { "name": "Business Continuity", "statuses": [1, 2, 4, 4] }
+      ]
+    },
+    {
+      "id": "it",
+      "name": "Information Technology",
+      "percentage": 75.00,
+      "items": [
+        { "name": "Support Systems", "statuses": [1, 2, 2, 3] },
+        { "name": "IT Infrastructure", "statuses": [1, 2, 2, 3] },
+        { "name": "Cloud Infrastructure", "statuses": [3, 4, 4, 4] }
+      ]
+    },
+    {
+      "id": "governance",
+      "name": "Comprehensive Governance",
+      "percentage": 66.44,
+      "items": [
+        { "name": "Government Platforms", "statuses": [4, 3, 3, 5] }
+      ]
+    },
+    {
+      "id": "channels",
+      "name": "Channels And Services",
+      "percentage": 100,
+      "items": [
+        { "name": "Service Quality", "statuses": [1, 2, 2, 3] },
+        { "name": "Digital Channels", "statuses": [1, 2, 2, 3] }
+      ]
+    },
+    {
+      "id": "beneficiary",
+      "name": "Beneficiary Centralization",
+      "percentage": 60.00,
+      "items": [
+        { "name": "User Engagement", "statuses": [1, 2, 2, 3] },
+        { "name": "User Relationship", "statuses": [1, 2, 2, 3] },
+        { "name": "User Experience", "statuses": [1, 2, 4, 5] }
+      ]
+    },
+    {
+      "id": "government",
+      "name": "Government Data",
+      "percentage": 87.50,
+      "items": [
+        { "name": "Data Governance", "statuses": [3, 3, 3, 3] },
+        { "name": "Data Usage & Analytics", "statuses": [1, 2, 2, 3] },
+        { "name": "Open Data", "statuses": [1, 2, 3, 4] }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "Research And Innovation",
+      "percentage": 17.65,
+      "items": [
+        { "name": "Innovation", "statuses": [1, 3, 3, 3] },
+        { "name": "Creative Solutions", "statuses": [1, 2, 2, 5] }
+      ]
+    }
+  ],
+  "complianceScore": {
+    "percentage": 65,
+    "label": "Basic Standards 2025"
+  },
+  "topLeaders": [
+    { "name": "Ahmed Al-Ali", "perspective": "Strategy Perspective", "percentage": 96 },
+    { "name": "Sarah Al-Khaled", "perspective": "Beneficiary Perspective", "percentage": 94 },
+    { "name": "Mohammad Al-Mansour", "perspective": "IT Perspective", "percentage": 92 }
+  ],
+  "recentActivities": [
+    { "text": "Document \"Strategy_Review.Pdf\" Was Uploaded By Ahmed Khaled", "time": "5 Min Ago", "color": "green" },
+    { "text": "Task \"Review Compliance Files\" Was Assigned To Mona Hamed", "time": "20 Mins Ago", "color": "orange" },
+    { "text": "New Criterion \"5.3 Digital Identity\" Was Created By Admin", "time": "1 Hour Ago", "color": "blue" }
+  ],
+  "monthlyPerformance": [
+    { "month": "Jan", "value": 45 },
+    { "month": "Feb", "value": 52 },
+    { "month": "Mar", "value": 48 },
+    { "month": "Apr", "value": 65 },
+    { "month": "May", "value": 58 },
+    { "month": "Jun", "value": 70 },
+    { "month": "Jul", "value": 75 },
+    { "month": "Aug", "value": 82 },
+    { "month": "Sep", "value": 78 },
+    { "month": "Oct", "value": 85 },
+    { "month": "Nov", "value": 90 },
+    { "month": "Dec", "value": 88 }
+  ],
+  "auditReadiness": {
+    "percentage": 80,
+    "overdueStats": 12,
+    "missingEvidence": 5
+  }
+}

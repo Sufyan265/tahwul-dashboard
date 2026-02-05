@@ -1,0 +1,52 @@
+{
+  "navigation": [
+    {
+      "id": "dashboard",
+      "label": "Dashboard",
+      "icon": "dashboard",
+      "href": "/",
+      "isActive": true
+    },
+    {
+      "id": "task",
+      "label": "Task",
+      "icon": "task",
+      "href": "/task",
+      "isActive": false
+    },
+    {
+      "id": "perspectives",
+      "label": "Perspectives",
+      "icon": "perspectives",
+      "href": "/perspectives",
+      "isActive": false
+    },
+    {
+      "id": "reports",
+      "label": "Reports",
+      "icon": "reports",
+      "href": "/reports",
+      "isActive": false
+    },
+    {
+      "id": "users",
+      "label": "Users",
+      "icon": "users",
+      "href": "/users",
+      "isActive": false
+    },
+    {
+      "id": "roles",
+      "label": "Roles",
+      "icon": "roles",
+      "href": "/roles",
+      "isActive": false
+    }
+  ],
+  "user": {
+    "id": "1",
+    "name": "Mohamed",
+    "avatar": null,
+    "role": "Admin"
+  }
+}

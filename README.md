@@ -15,7 +15,7 @@ A production-grade digital transformation assessment dashboard built with Next.j
 - **Responsive Design** - Modern UI with consistent color scheme and smooth interactions
 - **Navigation** - Full navigation system with sidebar for all major sections
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - **Framework:** [Next.js 16.1.6](https://nextjs.org/) with App Router and Turbopack
 - **Language:** [TypeScript](https://www.typescriptlang.org/)
@@ -24,7 +24,7 @@ A production-grade digital transformation assessment dashboard built with Next.j
 - **Icons:** [Lucide React](https://lucide.dev/)
 - **State Management:** React Hooks (useState, usePathname)
 
-## 📦 Prerequisites
+## Prerequisites
 
 Before running this project, ensure you have the following installed:
 
@@ -32,7 +32,7 @@ Before running this project, ensure you have the following installed:
 - **npm** 8.x or higher (comes with Node.js)
 - **Git** (optional, for cloning)
 
-## ⚙️ Installation
+## Installation
 
 1. **Clone or download the project:**
    ```bash
@@ -132,7 +132,7 @@ dashboard/
 | `/reports` | Reports and analytics |
 | `/users-roles` | User and role management |
 
-## 🎨 Key Components
+## Key Components
 
 ### Layout Components
 - **Sidebar** - Navigation with TAHWUL logo and 6 main sections
@@ -151,7 +151,7 @@ dashboard/
 - **EvidencesTab** - Evidence table with objective, criteria, weightage
 - **TableTab** - Detailed data tables with results
 
-## 📊 Data Structure
+## Data Structure
 
 The dashboard uses JSON files for data management:
 
@@ -183,7 +183,7 @@ The dashboard uses JSON files for data management:
 }
 ```
 
-## 🎨 Color Scheme
+## Color Scheme
 
 | Element | Color Code | Usage |
 |---------|-----------|--------|
@@ -216,7 +216,7 @@ The dashboard uses JSON files for data management:
 - Tailwind config: `tailwind.config.ts`
 - Component-level: Inline Tailwind classes
 
-## 🚢 Deployment
+## Deployment
 
 ### Deploy to Vercel (Recommended)
 
@@ -234,7 +234,7 @@ npm run build
 
 The output will be in `.next/` directory. Ensure your hosting platform supports Node.js and can run `npm start`.
 
-## 📝 Scripts Reference
+## Scripts Reference
 
 | Command | Description |
 |---------|-------------|
@@ -265,18 +265,3 @@ Reinstall dependencies:
 rm -rf node_modules package-lock.json
 npm install
 ```
-
-## 📚 Learn More
-
-- [Next.js Documentation](https://nextjs.org/docs)
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
-- [shadcn/ui Components](https://ui.shadcn.com/)
-- [TypeScript Handbook](https://www.typescriptlang.org/docs/)
-
-## 📄 License
-
-This project is private and proprietary.
-
----
-
-**Built with ❤️ using Next.js and modern web technologies**
